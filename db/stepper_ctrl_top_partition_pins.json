@@ -1,0 +1,57 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "step_pin[0]",
+					"strict" : false
+				},
+				{
+					"name" : "step_pin[1]",
+					"strict" : false
+				},
+				{
+					"name" : "step_pin[2]",
+					"strict" : false
+				},
+				{
+					"name" : "dir_pin[0]",
+					"strict" : false
+				},
+				{
+					"name" : "dir_pin[1]",
+					"strict" : false
+				},
+				{
+					"name" : "dir_pin[2]",
+					"strict" : false
+				},
+				{
+					"name" : "en_pin[0]",
+					"strict" : false
+				},
+				{
+					"name" : "en_pin[1]",
+					"strict" : false
+				},
+				{
+					"name" : "en_pin[2]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "uart_rx_pin",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

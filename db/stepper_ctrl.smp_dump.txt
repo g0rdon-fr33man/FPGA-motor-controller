@@ -1,0 +1,7 @@
+
+State Machine - |stepper_ctrl_top|uart_rx:u_rx|st
+Name st.S_STOP st.S_DATA st.S_START st.S_IDLE 
+st.S_IDLE 0 0 0 0 
+st.S_START 0 0 1 1 
+st.S_DATA 0 1 0 1 
+st.S_STOP 1 0 0 1 

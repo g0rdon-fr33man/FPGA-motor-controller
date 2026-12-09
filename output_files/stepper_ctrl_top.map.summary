@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Wed Dec 09 20:17:25 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Standard Edition
+Revision Name : stepper_ctrl_top
+Top-level Entity Name : stepper_ctrl_top
+Family : Cyclone IV E
+Total logic elements : 835
+    Total combinational functions : 705
+    Dedicated logic registers : 422
+Total registers : 422
+Total pins : 12
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
